@@ -14,7 +14,6 @@ import {
   BusyData,
   TimeSlot,
   getAvailableSlots,
-  getAllEmailsFromBusyData,
 } from "@/lib/scheduling";
 import { BookingFormData } from "@/lib/validations";
 
@@ -80,13 +79,7 @@ export function SchedulingWizard() {
     setIsLoadingSlots(true);
     
     // Get emails to check based on call type
-    let emailsToCheck: string[];
-    if (selectedCallType.id === "onboarding") {
-      // For onboarding, check all calendars
-      emailsToCheck = getAllEmailsFromBusyData(busyData);
-    } else {
-      emailsToCheck = selectedCallType.emails;
-    }
+    const emailsToCheck = selectedCallType.emails;
 
     const slots = getAvailableSlots(
       selectedDate,

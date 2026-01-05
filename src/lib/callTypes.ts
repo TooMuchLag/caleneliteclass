@@ -12,7 +12,7 @@ export const CALL_TYPES: CallType[] = [
     id: "onboarding",
     name: "Onboarding",
     duration: 30,
-    emails: [], // uses all emails from API
+    emails: ["matosoadolfo@gmail.com", "kaiofreitas1105@gmail.com"],
     description: "Call de boas-vindas e orientação inicial",
     requiresOnboarding: false,
   },
