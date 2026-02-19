@@ -36,7 +36,7 @@ export const CALL_TYPES: CallType[] = [
     id: "levantamento-caixa",
     name: "Levantamento de Caixa",
     duration: 30,
-    emails: ["matosoadolfo@gmail.com", "marcos.vieiradv@gmail.com", "kcyamoficial@gmail.com"],
+    emails: ["matosoadolfo@gmail.com", "marcos.vieiradv@gmail.com"],
     description: "Sessão para levantamento de caixa",
     requiresOnboarding: true,
   },
