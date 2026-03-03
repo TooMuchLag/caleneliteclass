@@ -42,7 +42,7 @@ export const CALL_TYPES: CallType[] = [
   },
   {
     id: "copy",
-    name: "Copy",
+    name: "Copy/ Criativos",
     duration: 30,
     emails: ["matosoadolfo@gmail.com", "marcos.vieiradv@gmail.com"],
     description: "Sessão focada em copywriting",
