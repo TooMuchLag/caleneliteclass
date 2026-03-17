@@ -21,6 +21,7 @@ import {
   FormMessage,
 } from "@/components/ui/form";
 import { Input } from "@/components/ui/input";
+import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { Loader2, Calendar, Clock } from "lucide-react";
 import { format } from "date-fns";
@@ -51,6 +52,7 @@ export function BookingDialog({
       name: "",
       phone: "",
       email: "",
+      issue: "",
     },
   });
 
@@ -143,6 +145,25 @@ export function BookingDialog({
                       <Input
                         type="tel"
                         placeholder="(11) 99999-9999"
+                        {...field}
+                        disabled={isSubmitting}
+                      />
+                    </FormControl>
+                    <FormMessage />
+                  </FormItem>
+                )}
+              />
+
+              <FormField
+                control={form.control}
+                name="issue"
+                render={({ field }) => (
+                  <FormItem>
+                    <FormLabel>Qual e sua dúvida ou problema?</FormLabel>
+                    <FormControl>
+                      <Textarea
+                        placeholder="Explique rapidamente o que voce esta enfrentando para prepararmos melhor a call"
+                        rows={4}
                         {...field}
                         disabled={isSubmitting}
                       />

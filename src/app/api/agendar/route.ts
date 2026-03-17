@@ -13,6 +13,7 @@ export async function POST(request: Request) {
       name: body.name,
       phone: body.phone,
       email: body.email,
+      issue: body.issue,
     });
 
     if (!formValidation.success) {
@@ -37,6 +38,7 @@ export async function POST(request: Request) {
       name: body.name,
       phone: body.phone,
       email: body.email,
+      issue: body.issue,
       timezone: "America/Sao_Paulo",
     };
 

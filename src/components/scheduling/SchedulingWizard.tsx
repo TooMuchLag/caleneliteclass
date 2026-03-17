@@ -15,7 +15,7 @@ import {
   TimeSlot,
   getAvailableSlots,
 } from "@/lib/scheduling";
-import { BookingFormData } from "@/lib/validations";
+import { BookingFormData, BookingPayload } from "@/lib/validations";
 
 type Step = "callType" | "datetime" | "confirm";
 
@@ -123,13 +123,14 @@ export function SchedulingWizard() {
     setIsSubmitting(true);
 
     try {
-      const payload = {
+      const payload: BookingPayload = {
         callType: selectedCallType.name,
         start: selectedSlot.startISO,
         end: selectedSlot.endISO,
         name: formData.name,
         phone: formData.phone,
         email: formData.email,
+        issue: formData.issue,
         timezone: "America/Sao_Paulo",
       };
 
