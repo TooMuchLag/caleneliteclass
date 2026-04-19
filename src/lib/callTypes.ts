@@ -27,7 +27,7 @@ export const CALL_TYPES: CallType[] = [
   {
     id: "trafego",
     name: "Tráfego",
-    duration: 60,
+    duration: 30,
     emails: ["junior19278@gmail.com" ],
     description: "Sessão sobre estratégias de tráfego",
     requiresOnboarding: true,
