@@ -186,12 +186,14 @@ export function SchedulingWizard() {
     }
   };
 
+  /*
   // Handle "already did onboarding" click
   const handleSkipOnboarding = () => {
     localStorage.setItem(ONBOARDING_KEY, "true");
     setOnboardingDone(true);
     toast.success("Onboarding marcado como concluído!");
   };
+  */
 
   // Handle back navigation
   const handleBack = () => {
@@ -281,7 +283,8 @@ export function SchedulingWizard() {
             />
           )}
 
-          {/* Skip onboarding option */}
+          {/*
+          Skip onboarding option
           {!onboardingDone && step === "callType" && (
             <div className="mt-10 pt-6 border-t border-dashed text-center">
               <p className="text-sm text-muted-foreground mb-3">
@@ -296,6 +299,7 @@ export function SchedulingWizard() {
               </Button>
             </div>
           )}
+          */}
         </CardContent>
       </Card>
 
