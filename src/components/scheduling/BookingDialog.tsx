@@ -78,7 +78,7 @@ export function BookingDialog({
           {/* Booking Summary */}
           <div className="bg-gradient-to-br from-primary/10 to-primary/5 rounded-xl p-4 space-y-3 border border-primary/20">
             <div className="flex items-center gap-2">
-              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-white font-bold text-sm">
+              <div className="w-8 h-8 rounded-lg bg-primary flex items-center justify-center text-primary-foreground font-bold text-sm">
                 {callType.name.charAt(0)}
               </div>
               <span className="font-semibold text-foreground">{callType.name}</span>

@@ -14,8 +14,8 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Scale Club - Agendamento",
-  description: "Agende sua call com a Scale Club",
+  title: "Elite Class - Agendamento",
+  description: "Agende sua call com a Elite Class",
 };
 
 export default function RootLayout({

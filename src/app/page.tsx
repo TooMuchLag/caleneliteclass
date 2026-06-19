@@ -3,7 +3,7 @@ import { Zap } from "lucide-react";
 
 export default function Home() {
   return (
-    <div className="min-h-screen bg-gradient-to-br from-slate-50 via-white to-slate-100 dark:from-zinc-950 dark:via-zinc-900 dark:to-zinc-950">
+    <div className="min-h-screen bg-gradient-to-br from-background via-background to-[#BABABA] dark:from-[#000029] dark:via-[#000051] dark:to-[#000029]">
       {/* Background decoration */}
       <div className="absolute inset-0 overflow-hidden pointer-events-none">
         <div className="absolute -top-40 -right-40 w-80 h-80 bg-primary/10 rounded-full blur-3xl" />
@@ -17,12 +17,12 @@ export default function Home() {
             <Zap className="h-4 w-4" />
             Agendamento Online
           </div>
-          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-zinc-900 via-zinc-700 to-zinc-900 dark:from-zinc-100 dark:via-zinc-300 dark:to-zinc-100 bg-clip-text text-transparent mb-4">
-            Scale Club
+          <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold bg-gradient-to-r from-[#000029] via-[#000051] to-[#173DED] dark:from-[#DCDEE2] dark:via-[#BABABA] dark:to-[#173DED] bg-clip-text text-transparent mb-4">
+            Elite Class
           </h1>
-          <p className="text-lg md:text-xl text-zinc-600 dark:text-zinc-400 max-w-lg mx-auto">
+          <p className="text-lg md:text-xl text-muted-foreground max-w-lg mx-auto">
             Agende sua call de forma rápida e simples.
-            <span className="block text-base mt-1 text-zinc-500">Escolha o tema, data e horário ideal para você.</span>
+            <span className="block text-base mt-1 text-muted-foreground/80">Escolha o tema, data e horário ideal para você.</span>
           </p>
         </div>
 
@@ -30,8 +30,8 @@ export default function Home() {
         <SchedulingWizard />
 
         {/* Footer */}
-        <footer className="mt-16 text-center text-sm text-zinc-400">
-          <p>© {new Date().getFullYear()} Scale Club. Todos os direitos reservados.</p>
+        <footer className="mt-16 text-center text-sm text-muted-foreground/70">
+          <p>© {new Date().getFullYear()} Elite Class. Todos os direitos reservados.</p>
         </footer>
       </main>
     </div>

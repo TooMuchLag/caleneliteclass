@@ -63,7 +63,7 @@ export function CalendlyStylePicker({
       {/* Header with call type info */}
       <div className="border-b pb-6">
         <div className="flex items-center gap-3 mb-3">
-          <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center text-white font-bold text-lg shadow-lg">
+          <div className="w-12 h-12 rounded-full bg-gradient-to-br from-primary to-primary/70 flex items-center justify-center text-primary-foreground font-bold text-lg shadow-lg">
             {callType.name.charAt(0)}
           </div>
           <div>

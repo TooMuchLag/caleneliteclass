@@ -10,12 +10,9 @@ interface CallTypeSelectorProps {
 }
 
 const iconColors = [
-  "from-violet-500 to-purple-600",
-  "from-blue-500 to-cyan-500",
-  "from-emerald-500 to-teal-500",
-  "from-orange-500 to-amber-500",
-  "from-pink-500 to-rose-500",
-  "from-indigo-500 to-blue-600",
+  "from-[#173DED] to-[#000051]",
+  "from-[#000051] to-[#000029]",
+  "from-[#173DED] to-[#000029]",
 ];
 
 export function CallTypeSelector({
@@ -29,7 +26,7 @@ export function CallTypeSelector({
           <Sparkles className="h-4 w-4" />
           Escolha sua sessão
         </div>
-        <h2 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-zinc-100 dark:to-zinc-400 bg-clip-text text-transparent">
+        <h2 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-[#000029] to-[#173DED] dark:from-[#DCDEE2] dark:to-[#173DED] bg-clip-text text-transparent">
           Qual tema você precisa?
         </h2>
         <p className="text-muted-foreground mt-2 max-w-md mx-auto">
@@ -49,7 +46,7 @@ export function CallTypeSelector({
           >
             <div className="flex items-center gap-4">
               <div className={cn(
-                "flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br flex items-center justify-center text-white font-bold text-lg shadow-lg",
+                "flex-shrink-0 w-12 h-12 rounded-xl bg-gradient-to-br flex items-center justify-center text-primary-foreground font-bold text-lg shadow-lg",
                 iconColors[index % iconColors.length]
               )}>
                 {callType.name.charAt(0)}
@@ -63,8 +60,8 @@ export function CallTypeSelector({
                 </p>
               </div>
               <div className="flex-shrink-0">
-                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-all">
-                  <ArrowRight className="h-5 w-5 text-primary group-hover:text-white transition-colors" />
+                <div className="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center group-hover:bg-primary group-hover:text-primary-foreground transition-all">
+                  <ArrowRight className="h-5 w-5 text-primary group-hover:text-primary-foreground transition-colors" />
                 </div>
               </div>
             </div>

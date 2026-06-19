@@ -19,43 +19,27 @@ export const CALL_TYPES: CallType[] = [
   },
   */
   {
-    id: "mineracao-modelagem",
-    name: "Mineração / Modelagem",
-    duration: 60,
-    emails: ["matosoadolfo@gmail.com", "nick.ribeiro1208@gmail.com", "alexandreotavio2002@gmail.com"],
-    description: "Sessão focada em mineração e modelagem de dados",
-    requiresOnboarding: true,
-  },
-  {
-    id: "trafego",
-    name: "Tráfego",
+    id: "analise-portfolio",
+    name: "Análise de portfólio",
     duration: 30,
-    emails: ["junior19278@gmail.com" ],
-    description: "Sessão sobre estratégias de tráfego",
+    emails: ["johnlucas.digital@gmail.com"],
+    description: "Sessão de análise estratégica do seu portfólio",
     requiresOnboarding: true,
   },
   {
-    id: "levantamento-caixa",
-    name: "Levantamento de Caixa",
+    id: "analise-edicao",
+    name: "Análise de edição",
     duration: 30,
-    emails: ["matosoadolfo@gmail.com", "alexandreotavio2002@gmail.com" ],
-    description: "Sessão para levantamento de caixa",
+    emails: ["johnlucas.digital@gmail.com"],
+    description: "Sessão para revisar e melhorar sua edição",
     requiresOnboarding: true,
   },
   {
-    id: "copy",
-    name: "Copy/ Criativos",
+    id: "organizacao-entrega",
+    name: "Organização da entrega",
     duration: 30,
-    emails: ["matosoadolfo@gmail.com", "nick.ribeiro1208@gmail.com", "alexandreotavio2002@gmail.com"],
-    description: "Sessão focada em copywriting",
-    requiresOnboarding: true,
-  },
-  {
-    id: "clonagem-site-lovable-dev",
-    name: "Clonagem / Site / Lovable / Dev",
-    duration: 60,
-    emails: [ "nick.ribeiro1208@gmail.com", "alexandreotavio2002@gmail.com"],
-    description: "Sessão técnica de desenvolvimento e clonagem",
+    emails: ["johnlucas.digital@gmail.com"],
+    description: "Sessão para organizar fluxo, prazos e entregáveis",
     requiresOnboarding: true,
   },
 ];
@@ -64,7 +48,8 @@ export function getCallTypeById(id: string): CallType | undefined {
   return CALL_TYPES.find((ct) => ct.id === id);
 }
 
-export function getAvailableCallTypes(_onboardingDone: boolean): CallType[] {
+export function getAvailableCallTypes(onboardingDone: boolean): CallType[] {
+  void onboardingDone;
   // Onboarding temporariamente desativado. Mantemos a lógica anterior comentada
   // para reativar depois sem precisar recriar a regra.
   /*

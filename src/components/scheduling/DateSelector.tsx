@@ -27,7 +27,7 @@ export function DateSelector({ selectedDate, onSelect }: DateSelectorProps) {
           <CalendarDays className="h-4 w-4" />
           Selecione a data
         </div>
-        <h2 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-zinc-900 to-zinc-600 dark:from-zinc-100 dark:to-zinc-400 bg-clip-text text-transparent">
+        <h2 className="text-2xl md:text-3xl font-bold bg-gradient-to-r from-[#000029] to-[#173DED] dark:from-[#DCDEE2] dark:to-[#173DED] bg-clip-text text-transparent">
           Quando podemos conversar?
         </h2>
         <p className="text-muted-foreground mt-2">
